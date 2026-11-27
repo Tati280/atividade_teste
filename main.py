@@ -15,4 +15,4 @@ fig1 = px.line (df, x = 'Date_reported', y = 'Cumulative_cases', color = 'Countr
 fig1.update_layout(xaxis_title = 'Data', yaxis_title = 'Número de Casos Acumulados', title_font_size = 30)
 fig1.show()
 
-t.plotly_chart(fig1, use_container_width=True)
+st.plotly_chart(fig1, use_container_width=True)
